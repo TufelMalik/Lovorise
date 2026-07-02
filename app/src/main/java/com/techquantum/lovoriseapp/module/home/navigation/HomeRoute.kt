@@ -1,9 +1,0 @@
-package com.techquantum.lovoriseapp.module.home.navigation
-
-import kotlinx.serialization.Serializable
-
-@Serializable
-sealed class HomeRoute {
-    @Serializable
-    data object HomeScreen : HomeRoute()
-}

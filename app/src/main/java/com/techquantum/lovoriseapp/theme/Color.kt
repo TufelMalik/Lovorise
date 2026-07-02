@@ -23,4 +23,8 @@ object ThemeColors {
     val TextPrimary = Color(0xFF000000)
     val TextPrimaryDark = Color(0xFFFFFFFF)
     val TextSecondary = Color(0xFF9CA3AF)
+    val TextMuted = Color(0xFF8E8E93)
+    val StoryBlueBorder = Color(0xFF007AFF)   // Standard highlight blue
+    val BackgroundDarkPremium = Color(0xFF0B0B0F)
+
 }
