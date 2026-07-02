@@ -1,0 +1,23 @@
+# Built objects
+bin/
+gen/
+out/
+build/
+app/build/
+
+# Gradle
+.gradle/
+.gradle-local-cache/
+gradle_cache/
+
+# IntelliJ/Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+
+# Local configuration
+local.properties
+.kotlin/
+.agents/
